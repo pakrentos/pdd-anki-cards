@@ -38,16 +38,13 @@ MODEL = genanki.Model(
                  '<div class="meta">📕 {{Number}}<br>{{Section}}</div>'),
     }],
     css="""
-.card{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:19px;
- line-height:1.5;color:#1a1a1a;background:#fafafa;text-align:left;max-width:720px;
- margin:0 auto;padding:14px 18px;}
-.q{font-weight:600;color:#0b3d91;}
+.card{font-size:19px;line-height:1.5;text-align:left;max-width:720px;margin:0 auto;padding:14px 18px;}
+.q{font-weight:600;}
 .a{margin-top:4px;}
 .a img.sign{height:38px;vertical-align:middle;margin:0 2px;}
-hr#answer{border:none;border-top:2px solid #0b3d91;margin:12px 0;}
-.meta{margin-top:16px;padding-top:8px;border-top:1px dashed #bbb;
- font-size:15px;color:#555;}
-ul{margin:4px 0 4px 0;padding-left:20px;}
+hr#answer{margin:12px 0;}
+.meta{margin-top:16px;font-size:15px;}
+ul{margin:4px 0;padding-left:20px;}
 """,
 )
 
